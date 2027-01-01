@@ -24,7 +24,7 @@ repos:
       - id: canonicalize
       - id: uv-lock
         additional_dependencies:
-          - uv==0.13.10 # pypi
+          - uv==0.14.0 # pypi
         files: ^\.github/publish/pyproject\.toml$
   - repo: https://github.com/codespell-project/codespell
     rev: v2.4.3
@@ -35,12 +35,12 @@ repos:
     hooks:
       - id: prettier
         additional_dependencies:
-          - prettier@3.10.1 # npm
+          - prettier@3.10.3 # npm
           - prettier-plugin-sh@0.20.2 # npm
           - prettier-plugin-toml@4.1.0 # npm
           - '@prettier/plugin-xml@0.12.0' # npm
   - repo: https://github.com/shellcheck-py/shellcheck-py
-    rev: v0.11.0.1
+    rev: v0.12.0.1
     hooks:
       - id: shellcheck
   - repo: https://github.com/jumanjihouse/pre-commit-hooks
